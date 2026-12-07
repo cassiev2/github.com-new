@@ -73,6 +73,9 @@ Asks whether the user means day or night before `get_window_advice` runs, so the
 ### MCP Protocol Principles (JSON-RPC and Transport)
 
 ## c. Interaction Data Flow
+
+
+
 ### Decorator Implementation Details
 ### Dynamic Context and Error Handling
 
